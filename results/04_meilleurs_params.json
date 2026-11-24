@@ -1,0 +1,41 @@
+{
+  "RandomForest": {
+    "n_estimators": 200,
+    "max_depth": 35,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "max_features": "sqrt"
+  },
+  "XGBoost": {
+    "n_estimators": 500,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "min_child_weight": 3
+  },
+  "LogisticRegression": {
+    "C": 100.0
+  },
+  "reequilibrage": "S3_combine",
+  "scores_cv3": {
+    "RF": 0.9155,
+    "XGB": 0.8943,
+    "LR": 0.756
+  },
+  "seuil_binaire": 0.79,
+  "config_finale": {
+    "algorithme": "RandomForest",
+    "architecture": "flat (1 \u00e9tape)",
+    "reequilibrage": "S3_combine (under DDoS/DoS 50k + SMOTE Normal/Theft 5k)",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 35,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "max_features": "sqrt"
+    },
+    "note": "Le hi\u00e9rarchique am\u00e9liore le rappel des rares mais d\u00e9grade la pr\u00e9cision Normal et le F1 macro."
+  },
+  "verdict_H3": "Partiellement confirm\u00e9e : le 2 \u00e9tapes am\u00e9liore le rappel Theft (0.746 vs 0.730) et Normal (1.000 vs 0.966), mais la pr\u00e9cision Normal s'effondre (0.127 vs 0.958). Le mod\u00e8le flat est retenu."
+}
