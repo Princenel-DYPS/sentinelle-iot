@@ -1,0 +1,6 @@
+modele,taille_mo,temps_10k_ms,temps_1flux_us,us_par_flux_lot,n_colonnes
+RF_flat,20.33,27.7,13059.7,2.8,26.0
+XGBoost_flat,4.05,23.8,228.5,2.4,26.0
+LR_flat,0.0,0.5,25.4,0.0,26.0
+RF_hier_0.79,21.21,65.9,26568.3,6.6,26.0
+Préprocesseur,0.01,,,,
